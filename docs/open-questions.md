@@ -14,3 +14,4 @@
 - Quand faudra-t-il introduire un mécanisme `upgrade --dry-run` pour comparer les templates locaux aux templates du générateur ?
 - Quels réglages `.obsidian/` méritent d'être versionnés sans capturer l'état local d'une machine ?
 - Comment permettre à plusieurs projets de se relier via le vault sans créer une dépendance forte à un outil, un skill ou un moteur d'analyse particulier ?
+- Le nom `Knowledge Vault` décrira-t-il encore correctement le projet si celui-ci devient davantage un substrat vivant entre projets qu'un coffre de notes ?

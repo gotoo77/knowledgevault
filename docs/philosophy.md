@@ -91,9 +91,27 @@ Une mémoire d'ingénierie conserve aussi les relations entre les contenus :
 
 Knowledge Vault vise cette deuxième forme. Il ne s'agit pas d'accumuler plus de fichiers, mais de rendre les connaissances plus réutilisables.
 
-## Place dans un écosystème personnel
+## Mémoire d'un écosystème
 
 Le vault peut devenir un substrat commun entre plusieurs projets. Chaque projet garde son autonomie, mais peut exposer ou réutiliser des connaissances transversales : concepts, décisions, playbooks, observations, frictions, références.
+
+Dans cette perspective, Knowledge Vault n'est pas seulement la mémoire d'un projet. Il peut devenir la mémoire d'un écosystème de projets.
+
+Cette ambition ne demande pas de prédire à l'avance toutes les relations possibles. Elle demande surtout de conserver les traces sous une forme qui permettra aux relations d'apparaître plus tard :
+
+- un concept récurrent dans plusieurs projets ;
+- une forme d'expérience utilisée dans des contextes différents ;
+- une friction qui réapparaît dans plusieurs outils ;
+- une décision locale qui devient une méthode générale ;
+- un protocole d'analyse qui migre d'un projet à l'autre.
+
+Le réseau de connaissances doit émerger des usages observés, pas d'une ontologie prématurée.
+
+## Frontière du raisonnement
+
+Knowledge Vault ne doit pas devenir une base de connaissances "intelligente" au sens fort.
+
+Le vault conserve, relie, documente et versionne. Il ne raisonne pas à la place de l'utilisateur.
 
 Dans cette vision :
 
@@ -110,4 +128,3 @@ Cette séparation des responsabilités est importante. Le vault ne doit pas deve
 La prochaine étape importante n'est pas d'ajouter beaucoup de fonctionnalités. C'est d'utiliser réellement le vault, de consigner les frictions, puis de laisser ces frictions guider les outils futurs.
 
 Le projet doit avancer comme une mémoire vivante : par observation, consolidation et révision.
-

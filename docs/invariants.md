@@ -20,6 +20,7 @@ Ces invariants décrivent ce qui doit rester vrai pendant l'évolution du projet
 - Les scripts ne doivent pas écraser les fichiers existants.
 - Git est initialisé seulement lorsque cela est possible.
 - L'architecture ne dépend pas exclusivement d'Obsidian.
+- Le vault conserve, relie, documente et versionne ; le raisonnement automatisé reste une responsabilité externe.
 
 ## Evolution
 
@@ -27,4 +28,3 @@ Ces invariants décrivent ce qui doit rester vrai pendant l'évolution du projet
 - Les nouvelles abstractions doivent répondre à un usage observé.
 - Les ambiguïtés doivent être consignées plutôt que masquées.
 - Les conventions doivent être testables lorsque c'est raisonnable.
-
