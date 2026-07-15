@@ -10,6 +10,7 @@ knowledgevault/
 │   ├── invariants.md
 │   ├── obsidian-setup.md
 │   ├── open-questions.md
+│   ├── philosophy.md
 │   ├── repository-structure.md
 │   ├── vision.md
 │   └── yaml-metadata.md

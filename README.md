@@ -77,6 +77,7 @@ Les tests créent des répertoires temporaires et vérifient la structure, l'ide
 ## Documentation
 
 - [Vision](docs/vision.md)
+- [Philosophie](docs/philosophy.md)
 - [Arborescence du dépôt](docs/repository-structure.md)
 - [Invariants](docs/invariants.md)
 - [Configuration Obsidian](docs/obsidian-setup.md)
