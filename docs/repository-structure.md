@@ -8,6 +8,7 @@ knowledgevault/
 │   ├── architecture-decisions.md
 │   ├── critical-review.md
 │   ├── invariants.md
+│   ├── obsidian-setup.md
 │   ├── open-questions.md
 │   ├── repository-structure.md
 │   ├── vision.md
@@ -42,4 +43,3 @@ Cette séparation évite de mélanger :
 - le contenu humain d'un vault ;
 - les tests de comportement ;
 - les décisions de conception du projet Knowledge Vault lui-même.
-

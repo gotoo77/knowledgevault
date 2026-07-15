@@ -29,3 +29,19 @@
 - Les futurs protocoles d'extraction assistée par IA.
 - La relation pratique entre ce vault et Delibra.
 
+## Ajustements retenus après revue
+
+- Aligner Bash et PowerShell sur la copie récursive des templates.
+- Supprimer la dépendance Bash à `sort -z`.
+- Ajouter un `.gitignore` de vault pour les états locaux d'Obsidian et fichiers système.
+- Ajouter `.knowledge-vault.yml` comme métadonnée globale minimale.
+- Ajouter des templates `experiment` et `friction`, cohérents avec l'ambition du projet.
+- Utiliser les variables de date du plugin natif Templates d'Obsidian dans les modèles.
+
+## Ajustements différés
+
+- Détection fine des dépôts Git parents.
+- CLI `knowledge`.
+- Mécanisme d'upgrade avec revue de diff.
+- Configuration `.obsidian/` générée automatiquement.
+- CI GitHub Actions multi-OS.

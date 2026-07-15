@@ -67,10 +67,13 @@ foreach ($directory in $directories) {
 
 Copy-IfMissing (Join-Path $sourceDir "README.md") (Join-Path $target "README.md")
 Copy-IfMissing (Join-Path $sourceDir "index.md") (Join-Path $target "index.md")
+Copy-IfMissing (Join-Path $sourceDir ".gitignore") (Join-Path $target ".gitignore")
+Copy-IfMissing (Join-Path $sourceDir ".knowledge-vault.yml") (Join-Path $target ".knowledge-vault.yml")
 
 $templateRoot = Join-Path $sourceDir "99 Templates"
-Get-ChildItem -LiteralPath $templateRoot -File | Sort-Object Name | ForEach-Object {
-    $destination = Join-Path (Join-Path $target "99 Templates") $_.Name
+Get-ChildItem -LiteralPath $templateRoot -File -Recurse | Sort-Object FullName | ForEach-Object {
+    $relativePath = [System.IO.Path]::GetRelativePath($sourceDir, $_.FullName)
+    $destination = Join-Path $target $relativePath
     Copy-IfMissing $_.FullName $destination
 }
 

@@ -7,7 +7,7 @@ Les métadonnées YAML servent à rendre les notes plus faciles à classer, filt
 ```yaml
 ---
 type: journal
-created: 2026-07-15
+created: "{{date:YYYY-MM-DD}}"
 status: draft
 tags: []
 ---
@@ -26,10 +26,10 @@ tags: []
 - `confidence` : niveau de confiance pour une observation, par exemple `low`, `medium`, `high`.
 - `source` : source principale d'une observation ou référence.
 - `review_after` : date utile pour réviser une décision ou une observation.
+- `schema_version` : version globale du vault, conservée dans `.knowledge-vault.yml` plutôt que répétée dans chaque note.
 
 ## Règles
 
 - Ne pas ajouter un champ sans usage clair.
 - Ne pas encoder une ontologie complexe dans le YAML.
 - Garder les informations essentielles aussi dans le corps Markdown lorsque leur compréhension humaine est importante.
-

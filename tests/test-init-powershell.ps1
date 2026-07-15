@@ -42,7 +42,7 @@ try {
     Assert-File (Join-Path (Join-Path $Empty "Knowledge") "README.md")
     Assert-File (Join-Path (Join-Path $Empty "Knowledge") "index.md")
 
-    $Vault = Join-Path $TempRoot "Knowledge"
+    $Vault = Join-Path $TempRoot "Knowledge With Spaces"
     & $InitScript -Path $Vault | Out-Null
     if ($LASTEXITCODE -ne 0) {
         Fail "init script failed"
@@ -65,9 +65,18 @@ try {
 
     Assert-File (Join-Path $Vault "README.md")
     Assert-File (Join-Path $Vault "index.md")
+    Assert-File (Join-Path $Vault ".gitignore")
+    Assert-File (Join-Path $Vault ".knowledge-vault.yml")
     Assert-File (Join-Path $Vault "99 Templates/journal.md")
     Assert-File (Join-Path $Vault "99 Templates/decision.md")
+    Assert-File (Join-Path $Vault "99 Templates/experiment.md")
+    Assert-File (Join-Path $Vault "99 Templates/friction.md")
     Assert-File (Join-Path $Vault "99 Templates/playbook.md")
+    Assert-Contains (Join-Path $Vault "99 Templates/journal.md") "{{date:YYYY-MM-DD}}"
+
+    New-Item -ItemType Directory -Path (Join-Path $Vault "99 Templates/Nested") | Out-Null
+    Set-Content -LiteralPath (Join-Path $Vault "99 Templates/Nested/custom.md") -Value "nested custom template"
+    Set-Content -LiteralPath (Join-Path $Vault "03 Concepts/user-note.md") -Value "user content"
 
     Set-Content -LiteralPath (Join-Path $Vault "README.md") -Value "custom readme"
     Set-Content -LiteralPath (Join-Path $Vault "99 Templates/journal.md") -Value "custom journal"
@@ -75,9 +84,30 @@ try {
 
     Assert-Contains (Join-Path $Vault "README.md") "custom readme"
     Assert-Contains (Join-Path $Vault "99 Templates/journal.md") "custom journal"
+    Assert-Contains (Join-Path $Vault "99 Templates/Nested/custom.md") "nested custom template"
+    Assert-Contains (Join-Path $Vault "03 Concepts/user-note.md") "user content"
+
+    Remove-Item -LiteralPath (Join-Path $Vault "99 Templates/decision.md")
+    & $InitScript -Path $Vault | Out-Null
+    Assert-File (Join-Path $Vault "99 Templates/decision.md")
+    Assert-Contains (Join-Path $Vault "README.md") "custom readme"
 
     if (Get-Command git -ErrorAction SilentlyContinue) {
         Assert-Directory (Join-Path $Vault ".git")
+    }
+
+    $BadStructure = Join-Path $TempRoot "bad structure"
+    New-Item -ItemType Directory -Path $BadStructure | Out-Null
+    Set-Content -LiteralPath (Join-Path $BadStructure "03 Concepts") -Value "not a directory"
+    $badStructureFailed = $false
+    try {
+        & $InitScript -Path $BadStructure | Out-Null
+    } catch {
+        $badStructureFailed = $true
+    }
+
+    if (-not $badStructureFailed) {
+        Fail "script succeeded when an expected directory path was a file"
     }
 
     $BadTarget = Join-Path $TempRoot "not-a-directory"

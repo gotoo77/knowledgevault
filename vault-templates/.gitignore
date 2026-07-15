@@ -1,0 +1,12 @@
+# Obsidian state specific to one workstation
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian trash
+.trash/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+

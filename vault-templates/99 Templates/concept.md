@@ -1,6 +1,6 @@
 ---
 type: concept
-created: YYYY-MM-DD
+created: "{{date:YYYY-MM-DD}}"
 status: draft
 tags: []
 ---
@@ -16,4 +16,3 @@ tags: []
 ## Liens
 
 ## Questions ouvertes
-

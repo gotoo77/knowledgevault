@@ -48,6 +48,7 @@ Knowledge/
 ```
 
 Les scripts copient aussi des modèles Markdown dans `99 Templates/` si ces fichiers n'existent pas encore.
+Ils créent également un `.gitignore` adapté aux états locaux d'Obsidian et un fichier `.knowledge-vault.yml` indiquant la version de schéma du vault.
 
 ## Garanties initiales
 
@@ -78,6 +79,7 @@ Les tests créent des répertoires temporaires et vérifient la structure, l'ide
 - [Vision](docs/vision.md)
 - [Arborescence du dépôt](docs/repository-structure.md)
 - [Invariants](docs/invariants.md)
+- [Configuration Obsidian](docs/obsidian-setup.md)
 - [Décisions d'architecture initiales](docs/architecture-decisions.md)
 - [Questions ouvertes](docs/open-questions.md)
 - [Revue critique](docs/critical-review.md)

@@ -40,3 +40,18 @@ Décision : la première tranche se limite à `init-vault.sh` et `init-vault.ps1
 
 Conséquences : l'API utilisateur est minimale et facile à tester. Les commandes futures seront conçues après observation des usages.
 
+## AD-006 - Métadonnée globale de schéma
+
+Contexte : un futur outil `doctor` ou `upgrade` devra reconnaître un vault Knowledge Vault sans inspecter toute son arborescence.
+
+Décision : les scripts créent un fichier `.knowledge-vault.yml` minimal avec `schema_version` et l'identité du générateur.
+
+Conséquences : ce fichier sert d'identifiant technique léger. Il ne doit pas devenir une base de données ni contenir l'état vivant du vault.
+
+## AD-007 - Configuration Obsidian documentée plutôt qu'imposée
+
+Contexte : Obsidian peut être configuré par des fichiers `.obsidian/`, mais leurs formats sont externes au projet.
+
+Décision : la première tranche documente la configuration manuelle recommandée au lieu de générer un dossier `.obsidian/`.
+
+Conséquences : le vault est immédiatement ouvrable dans Obsidian, mais l'utilisateur doit activer les plugins natifs utiles. Cela évite de figer trop tôt une configuration Obsidian propriétaire.

@@ -1,6 +1,6 @@
 ---
 type: observation
-created: YYYY-MM-DD
+created: "{{date:YYYY-MM-DD}}"
 status: draft
 confidence: medium
 source:
@@ -20,4 +20,3 @@ tags: []
 ## Niveau de confiance
 
 ## Questions ouvertes
-

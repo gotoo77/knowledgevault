@@ -1,0 +1,5 @@
+schema_version: 1
+generator:
+  name: knowledgevault
+  version: 0.1.0
+

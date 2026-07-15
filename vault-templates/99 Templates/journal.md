@@ -1,11 +1,11 @@
 ---
 type: journal
-created: YYYY-MM-DD
-status: draft
+created: "{{date:YYYY-MM-DD}}"
+status: active
 tags: []
 ---
 
-# Journal - YYYY-MM-DD
+# Journal - {{date:YYYY-MM-DD}}
 
 ## Objectif
 
@@ -20,4 +20,3 @@ tags: []
 ## Questions ouvertes
 
 ## Prochaines actions
-

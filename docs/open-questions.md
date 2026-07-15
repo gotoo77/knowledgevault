@@ -10,4 +10,6 @@
 - Quelle part des validations doit rester dans des scripts simples avant d'introduire un vrai outil `knowledge validate` ?
 - Comment gérer l'évolution des templates déjà copiés dans des vaults existants ?
 - Quels artefacts Delibra devrait-il produire en premier pour apporter de la valeur sans rendre le vault dépendant de Delibra ?
-
+- Quelle politique adopter lorsqu'un vault cible appartient déjà à un dépôt Git parent ?
+- Quand faudra-t-il introduire un mécanisme `upgrade --dry-run` pour comparer les templates locaux aux templates du générateur ?
+- Quels réglages `.obsidian/` méritent d'être versionnés sans capturer l'état local d'une machine ?
