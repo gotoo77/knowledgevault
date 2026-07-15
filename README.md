@@ -81,6 +81,7 @@ Les tests créent des répertoires temporaires et vérifient la structure, l'ide
 - [Arborescence du dépôt](docs/repository-structure.md)
 - [Invariants](docs/invariants.md)
 - [Configuration Obsidian](docs/obsidian-setup.md)
+- [Future MCP integration](docs/future-mcp.md)
 - [Décisions d'architecture initiales](docs/architecture-decisions.md)
 - [Questions ouvertes](docs/open-questions.md)
 - [Revue critique](docs/critical-review.md)

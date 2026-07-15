@@ -15,3 +15,4 @@
 - Quels réglages `.obsidian/` méritent d'être versionnés sans capturer l'état local d'une machine ?
 - Comment permettre à plusieurs projets de se relier via le vault sans créer une dépendance forte à un outil, un skill ou un moteur d'analyse particulier ?
 - Le nom `Knowledge Vault` décrira-t-il encore correctement le projet si celui-ci devient davantage un substrat vivant entre projets qu'un coffre de notes ?
+- Quand le besoin observé justifie-t-il un premier `create_capture(request) -> created_note` plutôt qu'une simple capture manuelle ?

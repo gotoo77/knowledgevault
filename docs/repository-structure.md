@@ -7,6 +7,7 @@ knowledgevault/
 ├── docs/
 │   ├── architecture-decisions.md
 │   ├── critical-review.md
+│   ├── future-mcp.md
 │   ├── invariants.md
 │   ├── obsidian-setup.md
 │   ├── open-questions.md
