@@ -55,3 +55,11 @@ Contexte : Obsidian peut être configuré par des fichiers `.obsidian/`, mais le
 Décision : la première tranche documente la configuration manuelle recommandée au lieu de générer un dossier `.obsidian/`.
 
 Conséquences : le vault est immédiatement ouvrable dans Obsidian, mais l'utilisateur doit activer les plugins natifs utiles. Cela évite de figer trop tôt une configuration Obsidian propriétaire.
+
+## AD-008 - Historique limité des déploiements de développement
+
+Contexte : un déploiement GitHub Pages sur un chemin de développement unique, comme `/dev/`, écrase l'état précédent. Cette simplicité est pratique pour pointer vers la dernière version, mais elle rend plus difficile la comparaison avec un build récent ou l'analyse d'une régression.
+
+Décision : le chemin `/dev/` représente toujours le dernier build de développement. Chaque déploiement de développement peut aussi être publié sous `/dev/history/<commit>/`, où `<commit>` est l'identifiant court du commit déployé. Cet historique de développement est limité aux 10 derniers builds. Les builds associés à des tags Git utilisent un espace séparé, `/releases/<tag>/`, et ne sont pas soumis à cette limite.
+
+Conséquences : `/dev/` reste l'entrée stable pour tester l'état courant, tandis que `/dev/history/<commit>/` fournit une mémoire courte des versions récentes sans faire croître indéfiniment l'hébergement Pages. Les releases taguées restent distinguées des builds de développement et peuvent être conservées durablement. Cette décision définit la convention de publication ; elle n'implémente pas encore le workflow de déploiement.
